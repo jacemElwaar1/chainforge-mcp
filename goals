@@ -1,0 +1,8 @@
+🎯 Goal
+You want a big, practical MCP-based project — not just a “demo,” but a sandbox system where you can:
+1. Learn how MCP servers and clients communicate
+2. Build custom tools (API calls, DB logic, integrations, async jobs, etc.)
+3. Handle auth, permissions, errors, and structured outputs
+4. Add interactive UI via the Apps SDK or React
+5. Practice backend design patterns (Django, FastAPI, or Node)
+6. Use real-world domains (finance, crypto, AI agents, task automation…)

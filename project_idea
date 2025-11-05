@@ -1,0 +1,12 @@
+Project Idea: “ChainForge — an Intelligent Automation Hub**”
+Concept:
+Build a modular MCP-based automation system that connects multiple domains (finance, crypto, tasks, reports, AI agents, etc.).
+Think of it as an “AI orchestrator” that exposes tools (via MCP) for managing data, automating processes, and generating insights.
+You’ll practice:
+1. Building MCP tools that talk to real APIs (CoinGecko, Notion, Slack, GitHub, etc.)
+2. Designing a tool registry & execution system
+3. Handling structured I/O for each tool
+4. Implementing persistence (PostgreSQL, Redis)
+5. Building a React dashboard for visualizing tool results
+6. Integrating with OpenAI’s Responses API / ChatGPT Apps SDK
+7. Scaling via Celery workers or background jobs
